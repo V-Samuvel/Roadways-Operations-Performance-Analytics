@@ -99,23 +99,24 @@ Roadways-Operations-Performance-Analytics/
     └── Operation & Service Analysis.png
 ```
 
+
 ## Dashboard Previews
 
 ### Executive Overview
 
-![Executive Overview](Roadways%20Operations%20%26%20Performance%20Analytics/Screenshorts/ExecutiveOverview.png)
+![Executive Overview](Screenshots/ExecutiveOverview.png)
 
-### Route Performance
+### Route Performance Analysis
 
-![Route Performance Analysis](Roadways%20Operations%20%26%20Performance%20Analytics/Screenshorts/RoutePerformanceAnalysis.png)
+![Route Performance Analysis](Screenshots/RoutePerformanceAnalysis.png)
 
 ### Bus & Fleet Analysis
 
-![Bus & Fleet Analysis](Roadways%20Operations%20%26%20Performance%20Analytics/Screenshorts/Bus%26FleetAnalysis.png)
+![Bus & Fleet Analysis](Screenshots/Bus%26FleetAnalysis.png)
 
 ### Operations & Service Analysis
 
-![Operations & Service Analysis](Roadways%20Operations%20%26%20Performance%20Analytics/Screenshorts/Operation%26ServiceAnalysis.png)
+![Operations & Service Analysis](Screenshots/Operation%26ServiceAnalysis.png)
 
 ## How to Open the Project
 
