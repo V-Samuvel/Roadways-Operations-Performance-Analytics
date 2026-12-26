@@ -104,11 +104,11 @@ Roadways-Operations-Performance-Analytics/
 
 ### Executive Overview
 
-![Executive Overview](https://raw.githubusercontent.com/V-Samuel/Roadways-Operations-Performance-Analytics/main/Roadways%20Operations%20%26%20Performance%20Analytics/Screenshots/ExecutiveOverview.png)
+![Executive Overview](https://raw.githubusercontent.com/V-Samuel/Roadways-Operations-Performance-Analytics/main/Roadways%20Operations%20%26%20Performance%20Analytics/Screenshorts/ExecutiveOverview.png)
 
 ### Route Performance Analysis
 
-![Route Performance Analysis](https://raw.githubusercontent.com/V-Samuel/Roadways-Operations-Performance-Analytics/main/Roadways%20Operations%20%26%20Performance%20Analytics/Screenshots/RoutePerformanceAnalysis.png)
+![Route Performance Analysis](https://raw.githubusercontent.com/V-Samuel/Roadways-Operations-Performance-Analytics/main/Roadways%20Operations%20%26%20Performance%20Analytics/Screenshorts/RoutePerformanceAnalysis.png)
 
 ### Bus & Fleet Analysis
 
@@ -116,7 +116,7 @@ Roadways-Operations-Performance-Analytics/
 
 ### Operations & Service Analysis
 
-![Operations & Service Analysis](https://raw.githubusercontent.com/V-Samuel/Roadways-Operations-Performance-Analytics/main/Roadways%20Operations%20%26%20Performance%20Analytics/Screenshots/Operation%26ServiceAnalysis.png)
+![Operations & Service Analysis](https://raw.githubusercontent.com/V-Samuel/Roadways-Operations-Performance-Analytics/main/Roadways%20Operations%20%26%20Performance%20Analytics/Screenshorts/Operation%26ServiceAnalysis.png)
 
 ## How to Open the Project
 
