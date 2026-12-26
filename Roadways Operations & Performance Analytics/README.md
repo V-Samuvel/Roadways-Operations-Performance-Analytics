@@ -112,7 +112,7 @@ Roadways-Operations-Performance-Analytics/
 
 ### Bus & Fleet Analysis
 
-![Bus & Fleet Analysis](https://raw.githubusercontent.com/V-Samuel/Roadways-Operations-Performance-Analytics/main/Roadways%20Operations%20%26%20Performance%20Analytics/Screenshots/Bus%26FleetAnalysis.png)
+![Bus & Fleet Analysis](Roadways%20Operations%20%26%20Performance%20Analytics/Screenshorts/Bus%26FleetAnalysis.png)
 
 ### Operations & Service Analysis
 
