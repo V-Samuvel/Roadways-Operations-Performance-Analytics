@@ -142,9 +142,17 @@ Only publish datasets you are permitted to share. Remove confidential,
 personal, or restricted operational information before making the
 repository public.
 
-## Author
+## 👨‍💻 Author
 
-**Samuvel V**
+**Samuvel Vincent**
+
+Aspiring Data Analyst
+
+**Skills:** Power BI | SQL | Excel | Python | Data Analytics
+
+---
+
+## ⭐ If you found this project helpful, consider giving it a star!
 
 ------------------------------------------------------------------------
 
