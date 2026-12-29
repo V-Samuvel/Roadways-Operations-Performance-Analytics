@@ -153,8 +153,3 @@ Aspiring Data Analyst
 ---
 
 ## ⭐ If you found this project helpful, consider giving it a star!
-
-------------------------------------------------------------------------
-
-*Developed using Microsoft Power BI for roadways operations and
-performance analytics.*
