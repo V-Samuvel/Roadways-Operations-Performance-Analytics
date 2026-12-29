@@ -141,11 +141,14 @@ Only publish datasets you are permitted to share. Remove confidential,
 personal, or restricted operational information before making the
 repository public.
 
-## Author
+## 👨‍💻 Author
 
-**Samuvel V**
+**Samuvel Vincent**
 
-------------------------------------------------------------------------
+Aspiring Data Analyst
 
-*Developed using Microsoft Power BI for roadways operations and
-performance analytics.*
+**Skills:** Power BI | SQL | Excel | Python | Data Analytics
+
+---
+
+## ⭐ If you found this project helpful, consider giving it a star!
